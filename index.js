@@ -2,9 +2,9 @@ const mineflayer = require('mineflayer');
 
 function createBot() {
     const bot = mineflayer.createBot({
-        host: 'Botcahn106-2zz6.aternos.me',
-        port: 22756,
-        username: 'BotName',
+        host: 'error7769.aternos.me',
+        port: 29851,
+        username: 'anika',
         // version: '1.20' // আপনার সার্ভারের ভার্সন অনুযায়ী এটি পরিবর্তন করতে পারেন
     });
 
