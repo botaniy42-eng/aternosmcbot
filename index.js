@@ -4,7 +4,7 @@ function createBot() {
     const bot = mineflayer.createBot({
         host: 'error7769.aternos.me',
         port: 29851,
-        username: 'anika',
+        username: 'Anika chan,
         // version: '1.20' // আপনার সার্ভারের ভার্সন অনুযায়ী এটি পরিবর্তন করতে পারেন
     });
 
